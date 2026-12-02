@@ -1,33 +1,45 @@
-.menu {
-    position: fixed;
-    top: 20px;
-    right: 20px;
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    height: 100% !important;
 }
 
-.menu-trigger {
-    background-color: #F00;
-    width: 40px;
-    height: 40px;
-    cursor: pointer;
-    transition: all 0.4s ease;
-    z-index: 5000 !important;
+.header {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    height:15%;
+    color: #FFF;
+    background-color: #1d71bb;
 }
 
-.menu-trigger:hover {
-    background-color: #FFF000;
+.section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 30px; */
+    height: 70%;
+    background-color: #FF0;
 }
 
-.menu-trigger:hover .dropdown {
-    top: 0px;
+.section-block {
+    display: inline-block;
+    margin:5px;
+    height: 60%;
+    width: 32%;
+    background-color: #ff0800;
+    border-radius: 5%;
+    transition: all 0.3s ease;
+    border: 0px solid transparent;
 }
 
-.dropdown {
-    position: fixed;
-    top: -400px;
-    left: 0;
-    right: 0;
-    height: 200px;
-    background-color: #FDF;
-    transition: all 0.4s ease;
-    padding: 40px;
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 30px;
+    height:15%;
+    color: #FFF;
+    background-color: #000;
+
 }
