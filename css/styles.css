@@ -10,6 +10,35 @@ html, body {
     right: 20px;
 }
 
+.menu-trigger {
+    background-color: rgb(255, 255, 255);
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    z-index: 5000 !important;
+}
+
+.menu-trigger:hover {
+    color: #585858;
+}
+
+.menu-trigger:hover .dropdown {
+    top: 0px;
+}
+
+.dropdown {
+    position: fixed;
+    top: -400px;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background-color: rgb(124, 124, 124);
+    transition: all 0.4s ease;
+    padding: 40px;
+}
+
+
 .header {
     display: flex;
     align-items: center;
@@ -44,6 +73,11 @@ html, body {
     border-radius: 5%;
     transition: all 0.3s ease;
     border: 0px solid transparent;
+}
+
+.section-block:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.6);
 }
 
 .footer {
