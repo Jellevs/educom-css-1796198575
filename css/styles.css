@@ -1,16 +1,25 @@
-a:link {
-    color:red
+:root {
+    /* Text */
+    --standard_font: "Arial";
+    --text-color: #e4fd05;
+
+
+    /* Boxes */
+    --box-color: #dc3439;
+    --box-width: 100px;
+    --box-height: 200px;
+    --box-padding: 10px;
+
 }
 
-a:visited {
-  color: green;
+h1 {
+    font-family: var(--standard_font);
+    color: var(--text-color)
 }
 
-a:hover {
-  color: hotpink;
-  
-}
-
-a:active {
-  color: blue;
+.box {
+    width: var(--box-width);
+    height: var(--box-height);
+    background-color: var(--box-color);
+    padding: var(--box-padding);
 }
