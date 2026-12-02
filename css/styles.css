@@ -1,86 +1,33 @@
-:root {
-    /* Button */
-    --button-width: 200px;
-    --button-padding: 10px;
-    --button-color: #FFF;
-    --button-background-color: #F00;
-    --button-border-radius: 10px;
+.menu {
+    position: fixed;
+    top: 20px;
+    right: 20px;
 }
 
-
-
-.button-container a {
-    width: 200px;
-    padding: 10px;
-    color: #FFF;
+.menu-trigger {
     background-color: #F00;
-    
-    /* ROUNDING THE CORNERS */
-    border-radius: 10px;
-    
-    /* CREATED WITH THE SHADOW GENERATOR */
-    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-
-    /* Let's get rid of the underline */
-    text-decoration: none;
-    
-    /* Transition effect */
-    transition: all 0.5s ease;
-
-    display: inline-block;
-    margin-bottom: 10px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    z-index: 5000 !important;
 }
 
-.button-container a:hover {
-    background-color: #AF1F16;
-    /* Let's get rid of the underline */
-    text-decoration: none;
+.menu-trigger:hover {
+    background-color: #FFF000;
 }
 
-
-
-.button-container-vars a:hover {
-    background-color: #AF1F16;
-    text-decoration: none;
+.menu-trigger:hover .dropdown {
+    top: 0px;
 }
 
-
-.button-container-vars a {
-    background-color: var(--button-background-color);
-    color: var(--button-color);
-    padding: var(--button-padding);
-    width: var(--button-width);
-    border-radius: var(--button-border-radius);
-
-    display: inline-block;
-
-    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-
-    text-decoration: none;
-
-    transition: all 0.5s ease;
-    margin-bottom: 10px;
-
-}
-
-.button-container-gradient a {
-    background: linear-gradient(to right, #ff0000, #0000ff);
-    color: var(--button-color);
-    padding: var(--button-padding);
-    width: var(--button-width);
-    border-radius: var(--button-border-radius);
-
-    display: inline-block;
-
-    -webkit-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    -moz-box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.6);
-
-    text-decoration: none;
-
-    transition: all 0.5s ease;
+.dropdown {
+    position: fixed;
+    top: -400px;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background-color: #FDF;
+    transition: all 0.4s ease;
+    padding: 40px;
 }
