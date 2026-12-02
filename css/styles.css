@@ -4,13 +4,21 @@ html, body {
     height: 100% !important;
 }
 
+.menu {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
 .header {
     display: flex;
     align-items: center;
     padding-left: 20px;
     height:15%;
-    color: #FFF;
-    background-color: #1d71bb;
+    color: #000000;
+    background-color: #ffffff;
+    font-size:24px;
+
 }
 
 .section {
@@ -19,14 +27,19 @@ html, body {
     align-items: center;
     /* padding: 30px; */
     height: 70%;
-    background-color: #FF0;
+    background-color: rgb(255, 255, 255);
 }
 
 .section-block {
-    display: inline-block;
+    font-weight: bold;
+    color:#FFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     margin:5px;
     height: 60%;
     width: 32%;
+    font-size: 32px;
     background-color: #ff0800;
     border-radius: 5%;
     transition: all 0.3s ease;
@@ -35,11 +48,33 @@ html, body {
 
 .footer {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding-left: 30px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
     height:15%;
     color: #FFF;
-    background-color: #000;
+    background-color: #7a7a7a;
+    font-size:24px;
 
+}
+
+.rome {
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNn03Lm8XmAEaUqgQ_XRb6qdSc5rWJM9Dw5AIIHniU9Q&s=10");
+    background-position: center center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.bruxelles {
+    background: url("https://www.brussel.be/sites/default/files/styles/article_image__hd_/public/grand-place-photo_0.jpg?itok=MtR1NQk0");
+    background-position: center center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.new-york {
+    background: url("https://media.istockphoto.com/id/521714583/nl/foto/new-york-city-midtown-with-empire-state-building-at-sunset.jpg?s=612x612&w=0&k=20&c=4N5YewVhNDeuUst7GM-I8YjlcSLHWLo0IsVwked2eeU=");
+    background-position: center center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
 }
